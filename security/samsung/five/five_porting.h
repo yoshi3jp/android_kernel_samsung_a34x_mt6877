@@ -288,7 +288,6 @@ struct loop_device {
 	bool			idr_visible;
 };
 #else
-//#include "drivers/block/loop.h"
 #include "../../../drivers/block/loop.h"
 #endif
 
